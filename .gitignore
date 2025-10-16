@@ -1,5 +1,19 @@
+# Development and test files
 data_sample.json
+proxy_server.py
+server.py
+*.pyc
+__pycache__/
+
+# Helper documentation (not needed in production)
+DEPLOYMENT_GUIDE.md
+SUBMISSION_TEMPLATE.md
+deploy-github.ps1
+vercel-deploy.md
+
+# System files
 node_modules/
 .DS_Store
 *.log
+.env
 

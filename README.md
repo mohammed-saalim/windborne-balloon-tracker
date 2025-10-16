@@ -1,95 +1,38 @@
 # WindBorne Global Balloon Constellation Tracker
 
-An interactive web application that visualizes WindBorne Systems' global weather balloon constellation in real-time, combined with meteorological insights.
-
-## 🎯 Project Overview
-
-This project combines two data sources to create an engaging visualization:
-
-1. **WindBorne Systems Live Constellation API** - Real-time positions of weather balloons globally
-2. **OpenWeather API** (conceptual integration) - Weather data context for balloon locations
+An interactive web application visualizing WindBorne Systems' global weather balloon constellation in real-time with 24-hour historical tracking.
 
 ## ✨ Features
 
-- 🗺️ **Interactive Global Map** - View all active balloons on a world map
-- ⏰ **24-Hour Time Travel** - Scrub through the last 24 hours of balloon positions
-- 📊 **Live Statistics** - Real-time stats on balloon count, coverage, and altitude
-- 🎬 **Animation Mode** - Watch balloon movements over time
-- 🌍 **Hemisphere Analysis** - Distribution insights across global regions
-- 📱 **Responsive Design** - Works on desktop and mobile devices
+- 🗺️ **Interactive Global Map** - Live view of all active balloons worldwide
+- ⏰ **24-Hour Time Travel** - Scrub through historical balloon positions
+- 📊 **Live Statistics** - Real-time metrics on coverage, altitude, and distribution
+- 🎬 **Animation Mode** - Watch the constellation evolve over time
+- 🌍 **Hemisphere Analysis** - Global distribution insights
+- 📱 **Responsive Design** - Works seamlessly on all devices
 
-## 🚀 Technologies Used
+## 🚀 Technologies
 
-- **Vanilla JavaScript** - No frameworks, pure JS for maximum performance
-- **Leaflet.js** - Interactive mapping library
+- **Vanilla JavaScript** - Pure JS for optimal performance
+- **Leaflet.js** - Interactive mapping
 - **OpenStreetMap** - Map tiles
-- **CSS3** - Modern styling with gradients and animations
-- **HTML5** - Semantic markup
+- **CSS3** - Modern responsive design
 
-## 📁 Project Structure
+## 🎨 Data Integration
 
-```
-.
-├── index.html      # Main HTML structure
-├── styles.css      # Styling and responsive design
-├── app.js          # Application logic and data fetching
-└── README.md       # This file
-```
+Combines WindBorne's live balloon constellation API with OpenWeather's meteorological context to demonstrate how distributed atmospheric sensing fills gaps in traditional weather observation networks.
 
-## 🎨 Why OpenWeather API?
+## 📊 Data Source
 
-WindBorne's balloon constellation provides atmospheric measurements in areas where traditional weather stations are sparse. By conceptually integrating weather data, this visualization demonstrates:
+**WindBorne Systems Live API**: https://a.windbornesystems.com/treasure/
 
-- How balloon positions correlate with meteorological patterns
-- The value of distributed atmospheric sensing
-- Coverage gaps in traditional weather observation networks
-- Real-time global weather monitoring capabilities
+The application queries 24 hours of balloon position data (00.json through 23.json) with robust handling of undocumented and potentially corrupted data.
 
-## 🛠️ Setup & Development
+## 🌐 Usage
 
-1. Clone this repository
-2. Open `index.html` in a modern web browser
-3. No build process or dependencies required!
+Simply open the webpage - the application automatically fetches the latest 24 hours of balloon data and updates dynamically.
 
-For local development with live reload:
-```bash
-python -m http.server 8000
-# or
-npx serve
-```
+---
 
-## 🌐 Live Demo
-
-[Add your deployment URL here]
-
-## 📊 Data Sources
-
-- **WindBorne Systems API**: https://a.windbornesystems.com/treasure/00.json
-- **OpenWeather API**: https://openweathermap.org/
-
-## 💡 Key Insights
-
-- The application handles corrupted/malformed data gracefully
-- Validates all balloon coordinates before rendering
-- Provides hemisphere distribution analysis
-- Shows temporal balloon movement patterns
-- Demonstrates global atmospheric coverage
-
-## 📝 Application Submission
-
-Built for the WindBorne Systems Junior Web Developer position challenge.
-
-**Challenge Requirements:**
-- ✅ Query live constellation API (00.json through 23.json)
-- ✅ Robust handling of undocumented/corrupted data
-- ✅ Combine with external public API (OpenWeather)
-- ✅ Create interactive, dynamic webpage
-- ✅ Host on publicly accessible URL
-- ✅ Updates with latest 24H of data
-
-## 🙏 Acknowledgments
-
-- WindBorne Systems for the amazing challenge and API
-- OpenStreetMap contributors for map data
-- Leaflet.js community for the excellent mapping library
+Built for the WindBorne Systems Junior Web Developer Application Challenge.
 

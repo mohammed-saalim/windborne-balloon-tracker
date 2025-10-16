@@ -1,9 +1,14 @@
 // WindBorne Balloon Constellation Visualization
 // Combines live balloon data with OpenWeather API
 
-const WINDBORNE_API = 'https://a.windbornesystems.com/treasure';
+// Use proxy for local development, direct API for production
+const IS_LOCAL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+const WINDBORNE_API = IS_LOCAL ? '/api/treasure' : 'https://a.windbornesystems.com/treasure';
 const OPENWEATHER_API_KEY = ''; // Users can add their own key or use demo mode
 const MAX_HOURS = 24;
+
+console.log(`🎈 Environment: ${IS_LOCAL ? 'LOCAL (using proxy)' : 'PRODUCTION (direct API)'}`);
+console.log(`📡 API endpoint: ${WINDBORNE_API}`);
 
 // Global state
 let balloonDataHistory = [];
