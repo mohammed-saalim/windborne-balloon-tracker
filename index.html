@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WindBorne Global Balloon Constellation - Live Weather Tracking</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎈 WindBorne Global Balloon Constellation</h1>
+            <p class="subtitle">Real-time weather monitoring from the sky • Live 24H tracking</p>
+        </header>
+
+        <div class="stats-panel">
+            <div class="stat-card">
+                <div class="stat-value" id="balloon-count">--</div>
+                <div class="stat-label">Active Balloons</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="countries-count">--</div>
+                <div class="stat-label">Countries Covered</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="avg-altitude">--</div>
+                <div class="stat-label">Avg Altitude (km)</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="data-age">Current</div>
+                <div class="stat-label">Data Status</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="time-control">
+                <label for="time-slider">Time Travel: <span id="time-label">Current</span></label>
+                <input type="range" id="time-slider" min="0" max="23" value="0" step="1">
+                <div class="time-markers">
+                    <span>Now</span>
+                    <span>12h ago</span>
+                    <span>24h ago</span>
+                </div>
+            </div>
+            <button id="play-btn" class="play-button">▶ Play Animation</button>
+        </div>
+
+        <div id="map"></div>
+
+        <div class="info-panel">
+            <h3>🌍 Global Weather Coverage Insights</h3>
+            <div id="insights-content">
+                <p>Loading balloon constellation data...</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Data Sources: <a href="https://a.windbornesystems.com/treasure/00.json" target="_blank">WindBorne Systems Live API</a> • <a href="https://openweathermap.org/" target="_blank">OpenWeather API</a></p>
+            <p>Built for WindBorne Systems Junior Web Developer Application</p>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
